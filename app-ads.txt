@@ -14,7 +14,7 @@ bidmachine.io,466,DIRECT
 
 #Replace the Business_ID below with your Meta Business ID
 
-facebook.com, 2201614561241180, DIRECT, c3e20eee3f780d68
+facebook.com, 2201614561241180, RESELLER, c3e20eee3f780d68
 
 #Add other networks if applicable
 
